@@ -9,6 +9,7 @@ A turn has **6 segments**.
 - **Quick Action (1 Segment):** Drawing a blade, shifting facing, moving 1 Hex.
 - **Anticipated Defense (2 Segments / Minor Action):** You must save a Minor Action during your turn to remain eligible for **Active Defense** reactions during the round. 
 - **Banking:** Unused segments convert to SP at start of next turn (2 Segments = 1 SP).
+- **Attack cost (LOCKED 2026-12-05):** each attack costs SP equal to the weapon family's BP factor (Ch.6 §4) — once per attack. Using the weapon to parry costs nothing extra. Half points round up (LOCKED 2026-12-06).
 
 ### Chapter 5.1 — Active vs. Passive Defense
 - **Passive Defense:** Automatic physical protection derived from gear (Armor Soak, Shield Ballistic Protection). Requires no roll and does not consume reactions.
@@ -37,10 +38,10 @@ A turn has **6 segments**.
 ### Chapter 5.2 — Specialized Actions
 - **Take a Breath (Minor Action / 2 Segments):** A quick pause to refocus. Restore **+1 SP**.
 - **Recovery (Full Round / 6 Segments):** Automatic at 0 SP. The character spends their entire turn regaining composure. Restore SP = **Regeneration Rate × 2**.
-- **First Aid (Major Action / 4 segments):** A character can treat themselves or an adjacent ally. This removes **Bleed 1** or restores 1 lost HP from a "Partial" success wound.
+- **First Aid (Major Action / 4 segments):** A character can treat themselves or an adjacent ally. This removes **Bleed** (§6) or restores 1 lost HP from a "Partial" success wound.
 
 ## Chapter 6 — The Combat Resolution Pipeline
-To ensure physical realism, combat follows a linear 8-stage pipeline. Interactive sheets automate calculations; players resolve the dice.
+To ensure physical realism, combat follows a linear pipeline. Interactive sheets automate calculations; players resolve the dice.
 
 ### 1. Force Generation & Defensive Eligibility
 Compare the kinetic energy of the strike to determine which reactions are physically possible.
@@ -49,52 +50,73 @@ Compare the kinetic energy of the strike to determine which reactions are physic
     1. Refer to *Table 1 (Defensive Eligibility)* to see if the target can physically react.
     2. Check **Starting Capacity** to see if the target has reactions remaining this round.
 
-### 2. Hit Resolution (Stage 1 Roll)
+### 2. The Throw (LOCKED 2026-12-06)
+One throw, three kinds of dice. Each die answers one question, so the throw can be told back as a short story (§7).
+
+| Die | Answers | Output |
+|---|---|---|
+| **3d6** | Did it hit, and how well? | Hit tier (`10_reference_tables.md` Table 3) |
+| **Location die** (a separate die, red) | Where on the body? | Body area (below) |
+| **Weapon die** (one d6) | How well was the weapon used, and exactly where in the area? | Weapon effect (§5) |
+
+**IS** (Impact Severity) is a number, not dice (§3).
+
+#### Hit Resolution
 `3d6 + Skill + DEX Bonus vs Target Defense` (attack vs. defense: Ch.5.1)
 - **Fail (0-8):** See *Table 3*. Catastrophic results like BP loss or becoming **Unbalanced**.
-- **Partial (9-12):** Minimal hit, no bonus IS.
+- **Partial (9-12):** Minimal hit, no weapon-die bonus.
 - **Success (13-17):** Clean Hit. Standard weapon damage.
-- **Great Success (18–19) / Natural 18:** **+1 IS Die** roll. If an attacker has a **Precision Perk**, they may perform a **Precision Effect Swap**, trading the extra IS Die for a specialized **Precision Effect (Table 11)**.
-- **Perfect Success (20+):** **+2 IS Dice** roll. If an attacker has a **Precision Perk**, they may perform a **Precision Effect Swap**, trading the extra IS Dice for a specialized **Precision Effect (Table 11)**.
+- **Great Success (18–19) / Natural 18:** **+1 to the weapon die.**
+- **Perfect Success (20+):** **+2 to the weapon die.**
+- **Precision Perk:** a bonus to the weapon die, reaching its 7+ results (§5).
 
-#### The Location Die (LOCKED 2026-11-23)
-One die of the Stage 1 roll is the **location die**, marked by colour. It is read twice: its value counts toward the hit total as usual, and its face gives the location. On a miss, it tells where the blow would have landed. Location is used **only for BP damage** (§7) — an abstraction.
+#### The Location Die
+Read from the bottom up, left first. On a miss, it tells where the blow would have landed.
 
 | Face | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
-| **Location** | Right arm | Left arm | Torso | Right leg | Left leg | Head |
+| **Location** | Left leg | Right leg | Left arm | Right arm | Torso | Head |
 
-- **Read first:** the location is read before the Glance Rule (§8) disables any dice, and before the Triples Rule removes one (`01c_CHARACTER_BUILD_PIPELINE_WIP.md` §2).
-- **Odds:** the better the hit, the more often it lands high on the table — a natural 18 is always the head. BP is greatest at the head, then the legs.
-- **Armor by location:** location makes armor by location possible (e.g. a helmet on the head) — not used yet.
+- **Read first:** before the Glance Rule (§8) disables any dice.
+- **Exposure, not severity:** wound counts show where blows *land*, not how *vital* the spot is. At Visby (1361) most cut wounds were on the lower legs (Thordeman 1939) because shield and guard covered the head and torso and left the legs below the rim open. Such evidence belongs to the location odds (legs have 2 of 6 faces), never to how hard a location bleeds or hurts. Severity comes from anatomy, e.g. the thigh artery.
+- **Armor by location:** possible (e.g. a helmet on the head) — not used yet.
 
-### 3. Impact Severity (IS Dice Pool)
-Calculate the number of d6 dice to be rolled.
-- `Base IS Pool = Attacker Body + STR Bonus`
-- **Success Modifier:** Apply Dice ± from the Hit Resolution (Stage 1).
-- **Positional Advantage:** 
-    - **Flank:** +1 IS Die.
-    - **Rear:** +2 IS Dice.
+### 3. Impact Severity (IS)
+- `IS = Attacker Body + STR Bonus` (the former pool size, `10_reference_tables.md` Table 2).
+- **Positional Advantage:** Flank +1 IS, Rear +2 IS (Ch.7). Fallen target +1 IS (§8).
 
-### 4. Impact Dice (Stage 2 Roll)
-Roll the final **IS d6** pool. Each die is read individually against the weapon's specific impact table.
+### 4. Base Damage
+For each pool (HP, SP, BP): `Base = IS × family factor × location factor`. **All rounding is up.**
 
-### 5. Weapon Interpretation (Raw Damage)
-Convert each die into raw **HP**, **SP**, or **AP** using the *Weapon Family Impact Tables*. 
-- *Note: Weapon Tags (Sharp, Crushing) are applied to the raw totals here.*
+| Family | HP | SP | BP |
+|---|---|---|---|
+| Blade | 1 | 1 | 0.5 |
+| Spear | 1 | 0.5 | 0.5 |
+| Axe | 1.5 | 1 | 1.0 |
+| Blunt (maces) | 1 | 1 | 1.0 |
+| Heavy Hammers (Blunt) | 1 | 1 | 1.5 |
+| Impact Head tag | — | — | +0.5 |
 
-### 6. Ballistic Protection & Armor Soak
-Incoming force is reduced by physical barriers before hitting the armor layers.
-- **Shield Ballistic Protection (if applicable):** If the attack strikes a protected facing (Front/Flank), subtract the Shield's **Ballistic Protection** from the raw totals.
-- **Armor HP Soak:** `max(0, Armor HP Soak - Total AP)`.
-- **Net HP/SP Damage:** Subtract the effective armor soak from the remaining totals. 
-- *Armor and shields never reduce BP damage. AP reduces HP Soak only, never SP Soak (`10_reference_tables.md` Table 8).*
+| Location | HP | SP | BP |
+|---|---|---|---|
+| Legs (1–2) | 1 | 1 | 1 |
+| Arms (3–4) | 1 | 0.5 | 0.5 |
+| Torso (5) | 1 | 1.5 | 1 |
+| Head (6) | 1.5 | 1.5 | 1.5 |
 
-### 7. Balance Damage (BP)
-`BP Damage = round(IS Pool * Weapon BP Modifier)`, adjusted by the hit's location (§2, The Location Die); how each location acts on this formula is OPEN. 
+### 5. Armor, then the Weapon Die
+1. **Shield and armor soak** come off the base damage (`10_reference_tables.md` Tables 7, 7.1). Shield Durability is checked against the SP damage. Armor and shields never reduce BP damage.
+2. **AP** shown by the weapon die works on the base damage, before soak (it reduces HP Soak only).
+3. **No damage through soak means no weapon effect.** Otherwise add the weapon-die bonuses (Glance applies to the natural die first, §8) and read the weapon-die grid for the weapon family and location. There is no cap; results of 7+ are the precision strikes (former Table 11).
+4. **The weapon die scales:** 6 is a great blow, 1 a poorer one but still a hit. Each family has its perk — swords extra Bleed, spears the highest AP, axes some crush (SP), blunt the full crush (most SP). The grids are not yet written (`90_TODO_development_tracking.md` §2).
+
+### 6. Bleed
+**Bleed** is HP damage that continues: each following round it deals half the previous amount again, rounded down, until it reaches 0. Cut and pierce weapons (sword, spear, axe) cause Bleed, depending on the location; blunt weapons cause only inner Bleed, from vital organs. **First Aid** removes Bleed (Ch.5.2).
+
+### 7. Balance Damage (BP) and Narration
 1. **Apply Resistance**: Subtract **Steadfast (-2)** or **Grounded (-1)** from the incoming BP damage. 
 2. **The Stability Rule**: If a character's current BP < 4 (Unstable/Stumbling), they **lose all BP Resistance** for the rest of the turn.
-3. **Note**: Gear Armor Soak does not reduce BP damage. 
+3. **Narration:** the throw is told back as a story, using the grid's part names — *"A solid swing at the torso, with weight behind it. The mace drove into his chest: the wind went out of him and he reeled."*
 
 ### 8. Consequences & Fatigue
 Apply final HP, SP, and BP losses. Check for failure states (Unconscious, Stunned, Knocked Down) and Gear Fatigue (Armor/Shield damage).
@@ -102,14 +124,14 @@ Apply final HP, SP, and BP losses. Check for failure states (Unconscious, Stunne
 #### Systemic Integrity (Shock Status)
 As systemic Integrity (SP) is lost, the character faces a physiological "shutdown." This is modeled by disabling high d6 results (**The Glance Rule**: Disabled dice are treated as a **1**).
 - **Stable (> 1/2 SP)**: Normal operation.
-- **Rattled (≤ 1/2 SP)**: **Disable 6s.** (A 6 becomes a 1). Affects all 3d6 checks and IS rolls.
-- **Staggered (≤ 1/4 SP)**: **Disable 5s & 6s.** (5s and 6s become a 1). Affects all 3d6 checks and IS rolls.
+- **Rattled (≤ 1/2 SP)**: **Disable 6s.** (A 6 becomes a 1). Affects all 3d6 checks and the natural weapon die.
+- **Staggered (≤ 1/4 SP)**: **Disable 5s & 6s.** (5s and 6s become a 1). Affects all 3d6 checks and the natural weapon die.
 - **Disabled (0 SP)**: **Physiological Shutdown.** The character is removed from the tactical exchange until they recover at least 1 SP.
 
 #### Balance State Penalties
 - **Unstable (BP 2–3)**: The character is fighting to maintain their footing. They suffer a **-1 penalty to all Defense rolls**.
 - **Stumbling (BP 1)**: The character is on the verge of falling. They suffer a **-2 penalty to all Defense rolls**.
-- **Knocked Down (BP 0)**: The character has lost their footing. They must spend a **Minor Action (2 segments)** to stand up. While down, incoming attacks gain **+1 IS Die** (Advantage).
+- **Knocked Down (BP 0)**: The character has lost their footing. They must spend a **Minor Action (2 segments)** to stand up. While down, incoming attacks gain **+1 IS** (Advantage).
 - **Unconscious (HP=0):** The character is removed from the tactical exchange.
 - **Beaten (Surrender/Route):** The character's spirit or tactical will is broken. They are removed from the exchange (see Chapter 8).
 
@@ -118,8 +140,8 @@ As systemic Integrity (SP) is lost, the character faces a physiological "shutdow
 ## Chapter 7 — Facing and Positional Exposure
 Positional exposure grants pure kinetic advantages (more dice) rather than accuracy bonuses.
 - **Front (3 Hexes):** Full defense; all reactions and shields apply. Provides **Ballistic Protection** (Soak).
-- **Flank (2 Side Hexes):** Partial exposure; Attacker gains **+1 IS Die**. Shield Ballistic Protection only applies here if **Shield Skill ≥ 3** (Heater/Tower).
-- **Rear (1 Hex):** Major exposure; No shield use, No reactions, Attacker gains **+2 IS Dice**.
+- **Flank (2 Side Hexes):** Partial exposure; Attacker gains **+1 IS**. Shield Ballistic Protection only applies here if **Shield Skill ≥ 3** (Heater/Tower).
+- **Rear (1 Hex):** Major exposure; No shield use, No reactions, Attacker gains **+2 IS**.
 
 ### Chapter 7.1 — Sensory Conditions (Obscured & Deafened)
 Facing describes what the body can physically cover. Sensory conditions describe what the mind can physically perceive — a Front-facing attacker can still land a blow with the impact of a Rear attack if the defender never saw or heard them coming (see `95_HISTORICAL_COMBAT_WIP.md`, Senses entries).
@@ -172,6 +194,6 @@ Formations are physical arrangements of unit hexes that provide group-level adva
 - **Shield-Wall (The Skjaldborg):** A line of 2+ adjacent units with shields facing the same way.
     - *Effect*: Members **Share Ballistic Protection**. Use the highest BP (Soak) value among the wall members for all front-facing hits.
 - **The Swine-Array (The Wedge):** A triangle of 3 units (One "Point," two "Shoulders" behind).
-    - *Effect*: When the Point unit charges, they gain **+1 IS Die** from the combined weight and momentum of the shoulders pushing them from behind.
+    - *Effect*: When the Point unit charges, they gain **+1 IS** from the combined weight and momentum of the shoulders pushing them from behind.
 - **Rear-Guard (Shared Cover):** A unit positioned directly in the hex behind a Tower Shield wielder.
     - *Effect*: The rear unit inherits the Tower Shield’s **Ballistic Protection** against ranged or reach attacks coming from the front, even if they are not using a shield themselves.

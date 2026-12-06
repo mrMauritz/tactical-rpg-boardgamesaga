@@ -56,7 +56,7 @@ Balance Damage (BD) is calculated per die rolled in Stage 2. **Armor DOES NOT re
 | **Heavy Hammers** (Blunt) | 1.5 BD | 12 BD |
 | **Impact Head Tag** | **+0.5 BD** (`07_weapon_and_armor_properties.md` Ch.9) | +4 BD (Additive) |
 
-*Families as in Table 6.*
+*Families as in Table 6. The same rate, once per attack, is the attack's SP cost (`05_battle_core.md` Ch.5).*
 
 ---
 

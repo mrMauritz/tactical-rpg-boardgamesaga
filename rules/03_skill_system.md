@@ -132,7 +132,7 @@ While a **Skill Tier** represents your level of competency, a **Skill Tag** repr
 
 ### 1. Function of Tags
 - **Binary Requirement**: Some advanced maneuvers (e.g., Skiing) **require** a specific tag to attempt, regardless of Tier.
-- **Specialization**: Tags provide **Advantage (+1 IS Die)** when applied to their specific niche.
+- **Specialization**: Tags provide **Advantage (+1 to hit / defense)** when applied to their specific niche.
 
 ### 2. Starting Tag Examples
 | Skill | Example Tags |
