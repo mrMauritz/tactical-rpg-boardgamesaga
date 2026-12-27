@@ -30,7 +30,7 @@ Core transformation: **Gain capabilities → expand real freedom → choose a pa
 
 **ESTABLISHED:** BG Saga has two hex maps, carrying weight differently:
 
-- **The Campaign Map** — weighted beforehand. Cities, nodes, and places of interest already carry particular weight in the world before the player arrives at them.
+- **The Campaign Map** — weighted beforehand. Places and settlements (§2c) already carry particular weight in the world before the player arrives at them.
 - **The Tactical Map** — the tactical importance of a position emerges from the situation and from how characters interact with the physical environment. This is where the tabletop influence matters most — a hex can matter for more than cover or height (see `05_battle_core.md`'s formation and terrain rules).
 
 Both run on the same shared engine (`01_system_foundations.md` Ch.1) — this is the spatial expression of Pillar 1, not a second resolution system.
@@ -43,6 +43,27 @@ Both run on the same shared engine (`01_system_foundations.md` Ch.1) — this is
 
 The event itself — how it responds to the party and how its goals form — is owned by `27_EVENTS.md`.
 
+## 2c. Places, Hosts, and the Campaign Map (LOCKED 2026-12-27)
+
+| Term | Meaning |
+|---|---|
+| **Place** | A campaign-map location that fits on one battle map |
+| **Settlement** (city, town) | Several places, each with its own condition and history — a city's river gate can be cut off while its assembly hall still offers shelter |
+| **Event hex** | Tactical map only (`27_EVENTS.md` §7) |
+
+| # | Place field | What it describes |
+|---|---|---|
+| 1 | **Location** | Where the place belongs on the campaign map |
+| 2 | **Physical condition** | What stands, has been destroyed, or has been rebuilt |
+| 3 | **Presence** | Who is there — a place can be abandoned, resettled, or invaded |
+| 4 | **Role and scale** | What purpose the place serves, what new role it gains, whether it expands or diminishes |
+| 5 | **Access** | Who can reach it, by which routes, whether it has been cut off or reconnected |
+
+- **Hosts and allies:** the company travels among hosts and allies. Where to shelter for the night is a campaign-level tactical decision. What a longer stay gives emerges from the game's mechanics and events — no separate rule.
+- **A place's condition affects what it can offer.** An arriving caravan changes what is available; damage can create scarcity or demand for rebuilding materials.
+- **Mission order matters.** Earlier action can secure help, remove an enemy advantage, or change the circumstances of a later fight.
+- **A crisis changes faction behaviour.** Factions may cooperate, field different forces, or threaten places they previously left alone (`22_FACTIONS_WIP.md` §1).
+
 ## 3. Freedom, Uncertainty, and Destiny
 
 **ESTABLISHED:** Destiny must gradually become visible but must never become a predictable route assembled by the player — that would replace saga with planning.
@@ -54,6 +75,16 @@ The event itself — how it responds to the party and how its goals form — is 
 - Destiny becomes visible only through what happens.
 
 > **Power gives the company freedom to act. The unknown gives its actions meaning. Destiny is revealed where the two meet.**
+
+## 3b. A World That Crumbles and Builds (LOCKED 2026-12-27)
+
+1. **Characters, places, and events carry weight.** They develop alongside the company and change what is possible for one another, including while the company is elsewhere. *"For an adventure to feel alive it must be alive."*
+2. **The player can begin from any faction.** The tensions are already on the map. You can make the smallest faction matter, take shelter with a larger one, or destroy it from within. Returning from another side gives the same conflict a different significance.
+3. **The world branches.** Factions and gods can develop in several directions. Choices and events can close some branches or give others greater weight. Chance influences which open branch develops. Players can affect the outcome while knowing only partly how far their actions reach. These branches are separate from the Wyrd's (`00E_CORE_VISION_AND_PILLARS_WIP.md` §1).
+4. **There are several ways the world can go under and several ways to save it.** What counts as salvation depends on whose side you are on; one person's death can be another's salvation. The same holds for the direction of the world and the realm of the gods.
+5. **The world pulls the company.** *"Who gets our help while the others wait?"* People and factions have reasons to seek you out; some offers may be too attractive to refuse (`26_CAMPAIGN_ECONOMY_WIP.md`).
+6. **Ambitions emerge through play.** Pleasing the gods, building a fierce company, gaining wealth, changing the world, or defeating a particular foe can each become a purpose. An unfinished undertaking can give a reason to keep going.
+7. **Replay depends on beginnings and opportunities.** Starting circumstances vary; the companions, relationships, equipment, resources, and events met along the way give each campaign its direction.
 
 ## 4. Replayability
 
@@ -74,6 +105,11 @@ Two open development fields: **(1)** challenges/possibilities for different form
 Atmospheric clues on record: mud, smoke, winter roads, crowded halls, damaged weapons, frightened horses, old obligations, unfamiliar customs, sacred places, rumours of uncertain truth.
 
 > **You gather people and power around you. You enter a world you cannot fully read. Your choices leave marks upon both the company and the world. Only gradually do you understand what kind of saga you are living.**
+
+## 5b. The Company on the Road (LOCKED 2026-12-27)
+
+1. **The wagon is a defining example of BGS design.** A wagon lets the company bring spare equipment. Travelling light can be quicker and leave more routes open; equipment left behind is unavailable when circumstances change. If an event is already unfolding, *what can we bring?* and *can we arrive in time?* are parts of the same decision. **The tactical choice comes from what people can carry, where they can travel, and how long the journey takes.**
+2. **Recovery and availability.** A company can win and still have to reconsider its next undertaking: who can travel or fight, what equipment remains usable, and how long recovery takes all matter (`11_injury_and_scars.md`).
 
 ## 6. Emergent Party Configuration
 

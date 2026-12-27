@@ -33,11 +33,11 @@ The deepest common form is **promised possibility**: something exists in the wor
 | Wages | Money | Sustains paid service and costly parties |
 | Hunger | Food | Sustains bodies and travel |
 | Alignment friction | Tolerance | Allows unlike members to remain together |
-| Loss of heart | Party morale | Sets the level each member's Warlust builds toward (§3.3) |
+| Loss of heart | Morale | Sets the level each member's Warlust builds toward (§3.3) |
 
 **Cohesion is not a resource but an indicator** (§3.2): it shows how well the party fits together.
 
-**Distinction:** Tolerance asks *can these people remain together despite their differences?* Cohesion shows *how well they fit together.* Party morale asks *do they still have the heart to go on?*
+**Distinction:** Tolerance asks *can these people remain together despite their differences?* Cohesion shows *how well they fit together.* Morale asks *do they still have the heart to go on?*
 
 > **Push forces movement. Pull gives movement direction. Morale keeps the party going. Cohesion shows how well it fits together. Tolerance allows unlike members to remain within it.**
 
@@ -50,15 +50,16 @@ The deepest common form is **promised possibility**: something exists in the wor
 ### 3.2 Cohesion (Indicator) — LOCKED 2026-11-23
 
 - **Derived from composition:** Cohesion is a number derived directly from the party's composition. It tells how much party tension there is from inviting members who do or do not fit together. It is visible, with no hidden value and no chance factor.
-- **Not a resource:** nothing earns or spends it. Victories and similar events affect party morale (§3.3), not Cohesion.
-- **Effects:** it affects party morale (§3.3). In the Rout Check it gives a buffer and a lifeline — the option *I must stay with my friends* (`05_battle_core.md` Ch.8 §2).
+- **Not a resource:** nothing earns or spends it. Victories and similar events affect Morale (§3.3), not Cohesion.
+- **Effects:** it affects Morale (§3.3). In the Rout Check it gives a buffer and a lifeline — the option *I must stay with my friends* (`05_battle_core.md` Ch.8 §2).
 - **Freedom of roster:** the player keeps full freedom to change members; the composition they choose sets Cohesion.
 - **Superseded (2026-11-23):** Individual Cohesion, Acceptance, and Cohesion growth from tenure, shared victories, Party Bond rewards, and special events.
 
 **ESTABLISHED relationship:** Bonds usually create drive/pull. Party bonds relate to Cohesion because they can provide a shared object of commitment; character bonds can create individual direction and friction, while party bonds can make direction common (`24_BONDS_AND_DEVOTION_WIP.md` §3).
 
-### 3.3 Party Morale — LOCKED 2026-11-23
+### 3.3 Morale — LOCKED 2026-11-23
 
+- **Naming (LOCKED 2026-12-27):** **Morale** is the party's; **Warlust** is each member's own (`01_system_foundations.md` Ch.3).
 - **A party resource:** the level each member's Warlust builds toward (`01_system_foundations.md` Ch.3). Warlust above it is *megin*.
 - **Affected by Cohesion** (§3.2).
 - **Raised by** victories, finding treasure, and the like.
@@ -71,7 +72,7 @@ Historical reflection raised possible party-specific demands — the list lives 
 
 **Do not add these automatically** — existing systems may already cover them: fatigue/rest connects to SP recovery (`01_system_foundations.md` Ch.3); health is represented through wounds, poison, physicians, and healing (`11_injury_and_scars.md`); equipment exists as concrete objects (`07_weapon_and_armor_properties.md`); devotion is progression/power, not ordinary subsistence (`24_BONDS_AND_DEVOTION_WIP.md` §4); reputation/legitimacy primarily open or close possibilities rather than being consumed.
 
-The universal hard-resource kernel currently remains closest to **money, food, tolerance, and party morale** — composition-specific parties may generate additional demands beyond that kernel.
+The universal hard-resource kernel currently remains closest to **money, food, tolerance, and Morale** — composition-specific parties may generate additional demands beyond that kernel.
 
 ---
-*Status: Foundational spark. Core four-resource kernel, Tolerance/Fondness, Cohesion (indicator) and Party Morale ESTABLISHED (§3.1–3.3); exact growth/tension numbers and conditional-resource tracking OPEN — see `90_TODO_development_tracking.md` §5. Last Updated: 2026-09-15.*
+*Status: Foundational spark. Core four-resource kernel, Tolerance/Fondness, Cohesion (indicator) and Morale ESTABLISHED (§3.1–3.3); exact growth/tension numbers and conditional-resource tracking OPEN — see `90_TODO_development_tracking.md` §5. Last Updated: 2026-09-15.*

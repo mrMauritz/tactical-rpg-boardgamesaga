@@ -69,9 +69,9 @@ Tracks concrete content and open decisions for `20_CAMPAIGN_CORE_WIP.md` through
 - [ ] Exact numeric values: growth rate per source, Tolerance capacity per leader attribute/ability, tension cost per friction-causing action.
 - [x] Acceptance trigger — superseded 2026-11-23: Cohesion is derived from party composition (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2).
 - [ ] Cohesion formula — how composition (fit between members) gives the number (`26` §3.2).
-- [ ] Party morale numbers — size, how much each source raises or lowers it, how Cohesion affects it (`26` §3.3).
+- [ ] Morale numbers — size, how much each source raises or lowers it, how Cohesion affects it (`26` §3.3).
 - [ ] Rout Check lifeline — how *I must stay with my friends* works (`05_battle_core.md` Ch.8 §2).
-- [ ] Exact Cohesion → Moral Pressure DC-reduction curve (buffer) and the auto-negate threshold for Rout Checks (`05_battle_core.md` Ch.8 §2).
+- [ ] Exact Cohesion → War Pressure DC-reduction curve (buffer) and the auto-negate threshold for Rout Checks (`05_battle_core.md` Ch.8 §2).
 - [ ] Whether conditional supplies (fodder, medicine, repair materials, reagents, ship maintenance) become tracked resources or remain event/equipment effects (`26_CAMPAIGN_ECONOMY_WIP.md` §4).
 - [ ] How persistent-world time advancement transforms factions, places, divinities, and unresolved events (`25_LEGACY_WIP.md` §2).
 
@@ -106,9 +106,13 @@ Tracks open items surfaced while implementing `00E_CORE_VISION_AND_PILLARS_WIP.m
 - [ ] Belief/Direction tier (`96_OATHS_WIP.md` §8b) — mechanism entirely undesigned: what it grants, if anything, and how/whether it's tracked.
 - [ ] **In-play time resolution** — how campaign time passes *during* a saga (real-time, per stretch of campaign time, or per party action). Distinct from between-saga persistent-world time advancement (§5, `25_LEGACY_WIP.md` §2). Must preserve the tactical significance of time: party speed decides which opportunities are within reach.
 - [ ] **Faction clock** — mechanism by which factions move on their own clock (`22_FACTIONS_WIP.md` §1); "Faction Pulse" (`06_adventure_and_prep.md` Ch.12) undefined.
+- [ ] **Starting combination** — how the starting seed, the starting faction, and the randomized companion roster combine (`21_COMPANIONS_WIP.md` §5).
+- [ ] **Clocks for places and characters** — they develop while the company is elsewhere (`20_CAMPAIGN_CORE_WIP.md` §3b), like the faction clock.
+- [ ] **Carrying and travel** — what people and a wagon can carry, travel speed, routes (`20_CAMPAIGN_CORE_WIP.md` §5b).
+- [ ] **Battle principles without mechanics** — control of space (`05_battle_core.md` Ch.7), suppression (Ch.5.2), lost capability (Ch.6 §8), sight range (Ch.8 §1), escape at the map edge (Ch.8 §5).
 - [ ] **Defense roll and redirect** — how the defense roll is resolved, and how much BP a redirect carries through (`05_battle_core.md` Ch.5.1).
 - [ ] **Mission objectives** — also decide what ends a fight and what counts as success or failure for each side (`05_battle_core.md` Ch.8 §4); the frame is set (objectives are two-way and can change inside the event, `27_EVENTS.md` §3); no objective content or catalogue exists yet (`20_CAMPAIGN_CORE_WIP.md` §2b).
-- [ ] Campaign Map weighting — "cities, nodes, and places of interest carry particular weight beforehand" (`20_CAMPAIGN_CORE_WIP.md` §2b) has no formula or numeric representation yet.
+- [ ] Campaign Map weighting — "places and settlements carry particular weight beforehand" (`20_CAMPAIGN_CORE_WIP.md` §2b) has no formula or numeric representation yet.
 
 - [ ] **Warlust numbers** — pool size, how it builds and depletes, how leaders inspire it, the cost of *megin* without training, and the outcomes by disposition in the party (`01_system_foundations.md` Ch.3).
 - [ ] **Máttr formula** — "Scale" is three values (Body, Size, Frame), not one; WIL enters as a value but END as a bonus; the formula grows with attributes while the Hallowing says Máttr grows only by surviving the Hollowed; capacity vs. current pool and its generation are undefined (`01_INTERNAL_ARCHITECTURE_WIP.md` §5).

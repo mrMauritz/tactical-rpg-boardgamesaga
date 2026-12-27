@@ -24,7 +24,7 @@
 
 | Aspect | Owner |
 |---|---|
-| Events sit on the campaign map, whose nodes are weighted beforehand | `20_CAMPAIGN_CORE_WIP.md` §2b |
+| Events sit on the campaign map, whose places are weighted beforehand | `20_CAMPAIGN_CORE_WIP.md` §2b |
 | An event can lead to a **mission** on the tactical map, with its own objectives — a battle is one kind | `20_CAMPAIGN_CORE_WIP.md` §2b |
 | Outcomes seed back onto the map (Reality and Wyrd layers) | `06_adventure_and_prep.md` Ch.15 |
 | What events may do to a companion (awaken the past, reveal hidden character, move alignment, fracture loyalty…) | `21_COMPANIONS_WIP.md` §2 |
@@ -46,6 +46,13 @@
 - **[1.3] Partial recognition** — the party may recognize that something matters before understanding how to engage with it, giving the player something concrete to investigate. This is the event-scale form of the unreadable world (`20_CAMPAIGN_CORE_WIP.md` §3, Guardrail 11).
 
 > *Players discover more within a single playthrough as they come to understand how their particular party encounters the world.*
+
+### 2.1 Events in Motion (LOCKED 2026-12-27)
+- **Events have a history and can evolve.** A situation may already be developing when the company meets it and can continue afterward. You can discover trouble, be asked to respond, or **be the trouble**.
+- **People and factions reach out.** Direct appeals carry particular weight (Sought Out, §7). The company can also find evidence of something that happened in its absence.
+- **Time and position make choices exclusive.** Two events can compete because the company cannot be in both places at once. Where you are, how quickly you travel, and how long you stay all matter.
+- **Companions and third parties belong within events.** A companion can set an event in motion; the event also handles who else is involved and how the parties relate (`21_COMPANIONS_WIP.md` §2).
+- **Discovery** is rolled against the party's skills and attributes.
 
 ---
 
@@ -98,7 +105,7 @@
 | **Gift** — a thing (Material, §8) | Helgi named and given a sword (*Helgakviða Hjörvarðssonar*, prose and st. 6–9); Æthelstan's gold ring and two chests of silver to Egill (*Egils saga* ch. 55) |
 | **Access** — doors open | The earned name as event condition ([2.3]) |
 | **Trait** — a lasting change | Bond grants are mostly Traits (`24_BONDS_AND_DEVOTION_WIP.md` §6; `02_perks_and_traits.md`) |
-| **Effect through an existing pipeline** | As Cohesion lowers the Moral Pressure DC (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2; `05_battle_core.md` Ch.8) |
+| **Effect through an existing pipeline** | As Cohesion lowers the War Pressure DC (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2; `05_battle_core.md` Ch.8) |
 
 **In the sources:** the earned name (*viðrnefni*) is already locked as part of character identity — given by others, from body, deeds, or character (`01c_CHARACTER_BUILD_PIPELINE_WIP.md` §6). Because a wound can name a person (Önundr *tréfótr*, for the leg lost at Hafrsfjörðr, *Grettis saga* ch. 2), a setback can become identity. A name is given with a gift: the valkyrie Sváva names the silent Helgi and gives him a sword (*Helgakviða Hjörvarðssonar*, prose before st. 6 and st. 6–9). A setback can therefore become identity, and identity a condition — the same small information doing several jobs [6.1].
 
@@ -188,7 +195,7 @@ Praise-verse that carries fame onward (*erfidrápa*; *Eiríksmál*, *Hákonarmá
 | **Oaths & Wyrd-thread** | Oath sworn, kept, broken, severed; Troth-Gravity; the Traveling Rot; Wyrd-Scars (the spiritual scar) | `96_OATHS_WIP.md` §3–7 | Bond / Oath, Wyrd |
 | **Feud** | Feud opened, escalated, or settled; Blood-Tether | `20b` §7.6; `96_OATHS_WIP.md` §8 | Bond / Oath, Consequence |
 | **Scars** | Physical scars and lasting injury (the body) | `11_injury_and_scars.md` §1 | Tactical Map, Consequence |
-| **Party resources** | Money (incl. compensation, wages, ransom), Food, Tolerance, Party morale; the company's growing soul | `26_CAMPAIGN_ECONOMY_WIP.md` §3–4; `20_CAMPAIGN_CORE_WIP.md` §5 | — (all) |
+| **Party resources** | Money (incl. compensation, wages, ransom), Food, Tolerance, Morale; the company's growing soul | `26_CAMPAIGN_ECONOMY_WIP.md` §3–4; `20_CAMPAIGN_CORE_WIP.md` §5 | — (all) |
 | **Material** | Things gained or lost: weapons, horses, ships, relics, land, refuge, captives, salvage | `20b` §7.6; `20_CAMPAIGN_CORE_WIP.md` §5 | Tactical Map, Place |
 | **Map seeds** | Reality-layer hex changes and Wyrd-layer seeds | `06_adventure_and_prep.md` Ch.15 | Place, Tactical Map |
 | **Knowledge & rumour** | What the party learns, or only partly grasps — something concrete to investigate. Works as conditions: what the party knows opens or shapes later events (LOCKED 2026-11-20) | This file, §2; `20_CAMPAIGN_CORE_WIP.md` §5; [1.3] | Place, Wyrd |

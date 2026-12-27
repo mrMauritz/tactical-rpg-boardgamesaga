@@ -34,5 +34,8 @@ Manifestations: character-creation unlocks; replayability unlocks; achievement u
 
 The map becomes a vessel carrying history across sagas.
 
+## 4. The Ending — *"How far did you go?"* (LOCKED 2026-12-27)
+The player can dissolve the company at any time. What impact did you have? How do the gods regard you? What wealth and equipment did you accumulate? **What world did you leave behind?** The ambitions that emerged in that playthrough (`20_CAMPAIGN_CORE_WIP.md` §3b) give those answers their weight.
+
 ---
 *Status: Foundational spark. How persistent-world time advancement transforms factions/places/divinities/unresolved events is OPEN — see `90_TODO_development_tracking.md` §5. Last Updated: 2026-09-14.*

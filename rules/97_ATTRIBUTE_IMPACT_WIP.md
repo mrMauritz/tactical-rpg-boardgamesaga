@@ -102,7 +102,7 @@
 *   **Óðr (Mystic Spirit):** **Ghost-Walking.** The Gand-reid (Wand-ride). Navigating the shadow-layer and negotiating with the actors of the spirit-world.
 
 *   **Mathematical Pools:**
-    *   **Moral Pressure:** The DC for enemy Rout Checks.
+    *   **War Pressure:** The DC for enemy Rout Checks.
     *   **Conduit (Seiðr):** The CHA Attribute Bonus to Seiðr checks — Negotiating (`01_INTERNAL` Spirit Layer §2).
 *   **Physical Pillar (Lá):** **The Gaze.** Broad contextual awareness vs. narrow technical focus.
     *   *Maneuvers:* **Terror-Gaze** (Forced Rout Check), **The Heihō** (Architect of the Falsehood/Voiding hexes).

@@ -50,7 +50,7 @@
 | CI1 | Large Roster (Numbers) | You want enough bodies to run Swarm/Engagement-Cap tactics in battle. | Scales your draw against the Money/Food resource kernel — more mouths to feed. | **CI1 → BO7 → CO1** |
 | CI2 | Small/Elite Roster | You want a tight, high-investment party and lower baseline upkeep. | Fewer bodies for Numbers tactics; no Engagement-Cap-stacking option. | CO3 (Elite/Costly economy pairs naturally with this) |
 | CI3 | Roster Churn | You want unrestricted freedom to swap companions for maximum utility — never taboo'd. | Forfeits the Individual Cohesion a kept veteran would've earned; new hires don't count until Accepted. | GO2 (build experimentation) |
-| CI4 | Party Stability | You want the real tactical payoff — high Party Cohesion lowers Moral Pressure DC, can auto-negate Rout Checks. | ⚠️ No stated cost — a pure soft incentive, nothing is lost by staying put beyond foregone churn-flexibility. | BI4 |
+| CI4 | Party Stability | You want the real tactical payoff — high Party Cohesion lowers War Pressure DC, can auto-negate Rout Checks. | ⚠️ No stated cost — a pure soft incentive, nothing is lost by staying put beyond foregone churn-flexibility. | BI4 |
 | CI5 | Tolerance-Spending Leadership | You want decisive, favoritism-driven choices with full visibility (no hidden roll). | Exceeding the buffer costs you one or more members outright. | — |
 | CI6 | Tolerance-Preserving Leadership | You want to avoid desertion risk entirely. | ⚠️ No stated cost for restraint itself. | — |
 | CI7 | Fixed Class/Race Bond (e.g. Paladin) | You want a potent, pre-loaded devotional bond without building it yourself. | Maximally irreversible — class change is explicitly "very rare"; Order-flavored versions risk Structural Collapse on misstep. | GI1, GI7 |
@@ -167,7 +167,7 @@ A **Dial** trades quality for quality — choosing one pole costs you the other.
 - **Devotion** — Deep (highest power-thresholds, strongest identity, but no redundancy if the bond breaks) ↔ Broad (resilient, hedged, but never peaks)
 - **Combat Philosophy** — Attrition (durable, HP/SP-for-SP builds, but burns Food/healing fast) ↔ Rogue/Covert (avoids the fight, but nothing to fall back on if caught)
 - **Tolerance Use** — Spend (decisive favoritism, no hidden roll) ↔ Preserve (avoids desertion risk, no stated cost for restraint)
-- **Roster Approach** — Churn (unrestricted optimization) ↔ Stability (Individual Cohesion accrues, lowers Moral Pressure DC in battle)
+- **Roster Approach** — Churn (unrestricted optimization) ↔ Stability (Individual Cohesion accrues, lowers War Pressure DC in battle)
 - **World Continuity** — New-World (fresh possibility-horizon) ↔ Continued-World (compounding inherited history)
 
 ### 7.10 Win-Condition Targeting (main — core resolution choices)

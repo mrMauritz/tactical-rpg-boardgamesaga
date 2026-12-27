@@ -36,7 +36,7 @@
 
 | Item | Explanation name | Where / source |
 | :--- | :--- | :--- |
-| **Merki** | Banner | Sigurðr jarl's raven banner (*Orkneyinga saga*) — its strength lies in the banner, not the bearer; Moral Pressure (`05` Ch.8) |
+| **Merki** | Banner | Sigurðr jarl's raven banner (*Orkneyinga saga*) — its strength lies in the banner, not the bearer; War Pressure (`05` Ch.8) |
 | **Lúðr** | War-horn | Battle signals; Gjallarhorn (*Gylfaginning* 51) |
 | **Kyndill** | Torch | Fire for fire-tagged attacks (Flammable, `07` Ch.12); burning-in (*brenna*) — the burning of Njáll (*Njáls saga* 128–129) |
 

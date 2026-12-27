@@ -36,6 +36,7 @@ A turn has **6 segments**.
 - **Spare Capacity:** Overcoming this cap (answering both attacks with Active Defense) requires a dedicated Progression Perk, such as **Twin Ward** (The Wall — see `02_perks_and_traits.md`). It is not available by default.
 
 ### Chapter 5.2 — Specialized Actions
+- **Trade-off actions (LOCKED 2026-12-27):** some actions achieve one purpose while making another harder. Suppression (from *MENACE*): a pinned target loses mobility and awareness but becomes harder to damage (`20b_STRATEGY_AND_BALANCE_MAP_WIP.md`, Ranged Tactics). Mechanics OPEN.
 - **Take a Breath (Minor Action / 2 Segments):** A quick pause to refocus. Restore **+1 SP**.
 - **Recovery (Full Round / 6 Segments):** Automatic at 0 SP. The character spends their entire turn regaining composure. Restore SP = **Regeneration Rate × 2**.
 - **First Aid (Major Action / 4 segments):** A character can treat themselves or an adjacent ally. This removes **Bleed** (§6) or restores 1 lost HP from a "Partial" success wound.
@@ -119,6 +120,8 @@ For each pool (HP, SP, BP): `Base = IS × family factor × location factor`. **A
 3. **Narration:** the throw is told back as a story, using the grid's part names — *"A solid swing at the torso, with weight behind it. The mace drove into his chest: the wind went out of him and he reeled."*
 
 ### 8. Consequences & Fatigue
+**Lost capability (LOCKED 2026-12-27):** damage can impair a particular function; what the character was carrying helps decide how much the loss matters (`11_injury_and_scars.md`).
+
 Apply final HP, SP, and BP losses. Check for failure states (Unconscious, Stunned, Knocked Down) and Gear Fatigue (Armor/Shield damage).
 
 #### Systemic Integrity (Shock Status)
@@ -142,6 +145,7 @@ Positional exposure grants pure kinetic advantages (more dice) rather than accur
 - **Front (3 Hexes):** Full defense; all reactions and shields apply. Provides **Ballistic Protection** (Soak).
 - **Flank (2 Side Hexes):** Partial exposure; Attacker gains **+1 IS**. Shield Ballistic Protection only applies here if **Shield Skill ≥ 3** (Heater/Tower).
 - **Rear (1 Hex):** Major exposure; No shield use, No reactions, Attacker gains **+2 IS**.
+- **Control of space (LOCKED 2026-12-27):** weapon type and tags govern it. Threatening someone who enters reach and threatening someone who tries to leave it are distinct weapon capabilities (`07_weapon_and_armor_properties.md`). Mechanics OPEN.
 
 ### Chapter 7.1 — Sensory Conditions (Obscured & Deafened)
 Facing describes what the body can physically cover. Sensory conditions describe what the mind can physically perceive — a Front-facing attacker can still land a blow with the impact of a Rear attack if the defender never saw or heard them coming (see `95_HISTORICAL_COMBAT_WIP.md`, Senses entries).
@@ -158,14 +162,16 @@ In *BoardGameSaga*, an opponent can be **Beaten** long before they are dead. Whe
 A combatant is **Beaten** (Routing or Surrendering) when their **Warlust** reaches 0 and they fail the Rout Check (§2). These **Reality Conditions** drain Warlust (LOCKED 2026-11-23):
 - **Systemic Collapse (SP = 0):** The target is **Disabled** (Physiological Shutdown).
 - **Positional Collapse (BP 0 after Stumbling):** The target is **Knocked Down** after more than 2 rounds in a **Stumbling/Unstable** state.
-- **Leader Lost:** The leader is defeated or flees — every subordinate's Warlust drains.
+- **Leader Lost:** The leader is defeated or flees — the Warlust of every subordinate who sees it drains.
+- **Comrade Falls:** seeing a comrade fall drains Warlust.
+- **Sight (LOCKED 2026-12-27):** a loss drains Warlust only in those who witness it; sight range decides who that is.
 
 Amounts are OPEN.
 
 ### 2. The Rout Check (Will vs. Pressure)
-When Warlust reaches **0**, the character rolls a **3d6 Rout Check** against a difficulty determined by the opponent's **Moral Pressure** (`01_system_foundations.md` Ch.3).
-- **Moral Pressure:** Set by the attacker's **WIL** or **CHA**.
-- **Cohesion (Campaign Layer):** Cohesion (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2) gives a party member a **buffer** — it lowers the effective Moral Pressure DC, and at a high enough threshold auto-negates the check entirely (automatic success), the same scaling-then-threshold shape as Devotion (`24_BONDS_AND_DEVOTION_WIP.md` §4.1) — and a **lifeline**: the option *I must stay with my friends*. Exact curve, threshold, and lifeline mechanics are OPEN, see `90_TODO_development_tracking.md` §5.
+When Warlust reaches **0**, the character rolls a **3d6 Rout Check** against a difficulty determined by the opponent's **War Pressure** (`01_system_foundations.md` Ch.3).
+- **War Pressure (named 2026-12-27):** Set by the attacker's **WIL** or **CHA**. Warlust pulls a fighter toward battle; War Pressure pushes them away from it.
+- **Cohesion (Campaign Layer):** Cohesion (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2) gives a party member a **buffer** — it lowers the effective War Pressure DC, and at a high enough threshold auto-negates the check entirely (automatic success), the same scaling-then-threshold shape as Devotion (`24_BONDS_AND_DEVOTION_WIP.md` §4.1) — and a **lifeline**: the option *I must stay with my friends*. Exact curve, threshold, and lifeline mechanics are OPEN, see `90_TODO_development_tracking.md` §5.
 - **Enemy morale:** set by the enemy's leader and group, and can be modified by the mission (§4).
 - **Result:**
     - **Success:** The character holds their nerve and stands at 0 Warlust.
@@ -179,6 +185,9 @@ Characters focused on non-lethal paths (WIL, CHA) use these mechanics to resolve
 
 ### 4. Victory and Defeat (LOCKED 2026-11-23)
 The mission defines what ends the fight and what counts as success or failure for each side (`27_EVENTS.md` §0, §10). The battle rules supply the outcomes — collapse, surrender, rout; their significance depends on the mission.
+
+### 5. Surrender and Escape (LOCKED 2026-12-27)
+The company can surrender if the event allows it. Otherwise, escape requires reaching the edge of the battle map.
 
 ---
 

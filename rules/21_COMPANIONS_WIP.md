@@ -42,7 +42,13 @@ Companions simultaneously function as: parts of the company's power, sources of 
 - Class and class history → `99_CLASS_TREES_WIP.md`.
 - Character bonds (vs. party bonds) → `24_BONDS_AND_DEVOTION_WIP.md` §3.
 - Death/departure → naturally replaced through recruitment; party bonds persist regardless since they belong to the main character (`24_BONDS_AND_DEVOTION_WIP.md` §3).
-- Cohesion → derived from party composition: how well the members fit together; party morale → the level Warlust builds toward (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2–3.3).
+- Cohesion → derived from party composition: how well the members fit together; Morale → the level Warlust builds toward (`26_CAMPAIGN_ECONOMY_WIP.md` §3.2–3.3).
+
+## 5. Identity, Beginnings, and Whom to Bring (LOCKED 2026-12-27)
+1. **Individual identities.** Companions can bring several distinctive skills, traits, or features. Ancestry contributes physical or temperamental tendencies; culture has a place in training; deeds, names, and recognition contribute to who someone becomes (`01c_CHARACTER_BUILD_PIPELINE_WIP.md`).
+2. **Background and talent are separate.** A new character can have a semi-random background perk, personal abilities, and several promising directions — a useful skill already, a perk particular to them, or promise in a role they have yet to grow into. The company may draw on only part of that potential.
+3. **The decision is whom to bring.** Once someone is part of the company, development happens through play. The player decides whether that person belongs in the party. Factions offer 0–2 recruitable characters (`22_FACTIONS_WIP.md` §1c).
+4. **The beginning — *"You came here, what you leave behind is up to you."*** The starting seed gives a character with a background, personal perks, and abilities. You can take that character or restart for another possibility. You then choose **one companion from a randomized roster**. How the seed, the starting faction, and the roster combine is OPEN.
 
 ---
 *Status: Foundational spark. No roster, recruitment, or event-table content yet. Last Updated: 2026-09-14.*

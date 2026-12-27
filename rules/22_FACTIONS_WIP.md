@@ -26,6 +26,36 @@
 
 **ESTABLISHED:** Factions move on their own clock, independent of the party. *How* that clock runs is OPEN (`90_TODO_development_tracking.md` §7); the only existing hook is the undefined "Faction Pulse" (`06_adventure_and_prep.md` Ch.12, Avoidance).
 
+## 1b. Faction Fields (LOCKED 2026-12-27)
+Alongside the vessel table (§1), every faction is described by eight fields:
+
+| # | Field | What it describes |
+|---|---|---|
+| 1 | **General alignment** | Order / Wild / Chaos |
+| 2 | **Social structure and authority** | Civil / Clan / Independent. Who can speak for the faction, and whose decision will its members honour? |
+| 3 | **Belief system** | Gods / Spirits / Personal |
+| 4 | **Resources, territory, and claims** | What the faction claims, what it controls, and what it can bring to bear |
+| 5 | **Ultimate goal** | What must endure or come into being for this faction to consider its world saved? |
+| 6 | **Primary enemy** | Whom the faction sees as its principal enemy, and why. That relationship can change |
+| 7 | **Bonds and dependencies** | Whom the faction relies on, who relies on it, and which ties or obligations matter |
+| 8 | **Internal tension** | Where members differ about the direction their faction should take |
+
+- **Recognized authority:** the Icelandic Alþingi shows its importance — whose word people would honour mattered to the outcome.
+- **Test factions:** elves, trolls, and brigands served as a test of how the eight fields create tensions between local factions.
+- **Branches:** a faction can develop in several directions (`20_CAMPAIGN_CORE_WIP.md` §3b) — separate from the Wyrd's branches.
+- **Starting side:** the player can begin from any faction (`20_CAMPAIGN_CORE_WIP.md` §3b).
+
+## 1c. What a Faction Can Offer (LOCKED 2026-12-27)
+1. **0–2 recruitable characters** (`21_COMPANIONS_WIP.md` §5).
+2. **Safe haven.**
+3. **Access to services**, including smiths and markets.
+4. **Missions** with rewards and opportunities to improve relations.
+5. **Access to locations.**
+6. **Information.**
+7. **Introductions and safe conduct** through its standing with others.
+8. **Recognition and standing** through acknowledgment of the company's deeds.
+9. **Direct aid**, such as provisions, loaned horses, or a temporary escort.
+
 ## 2. Known Factions
 
 **ESTABLISHED:** Each race is treated as a faction (see `21_COMPANIONS_WIP.md` on race as flavor-tendency, not attribute — a race-as-faction is a separate, worldly-political fact from a race's flavor identity). Within the Human Empire, three main factional powers — the list lives in `tables/02_FACTIONS_WIP.md`.

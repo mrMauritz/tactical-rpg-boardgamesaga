@@ -16,6 +16,11 @@
 
 A pre-simulated world (position + weight + randomness, run before play to test for balance) is a **technique** in service of Pillar 4 — not a pillar itself.
 
+**Branches (LOCKED 2026-12-27):** the Wyrd's tree and branches (Pillar 3) are separate from the branches factions and gods develop along (`20_CAMPAIGN_CORE_WIP.md` §3b).
+
+## 1b. The Spirit of Saga (LOCKED 2026-12-27)
+*Saga* draws on the Northern sagas, early RPG illustrations, John Bauer, Nils Gulliksson, and Tolkien's *The Hobbit*. Its colours are earthy. Nature has a power of its own, and the people who live there have reason to be humble before it. The unknown is a constant undercurrent.
+
 ## 2. The Six Values (what the game must feel like — the test the Pillars are measured against)
 
 1. The Icelandic saga aspect and historical anchor.
